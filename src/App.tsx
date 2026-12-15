@@ -39,15 +39,15 @@ export default function App() {
             {yes ? <Celebration onReplay={() => setYes(false)} /> : (
               <>
                 <BowDecoration />
-                <h1>Will you be mine? ♡</h1>
-                <p>I've been wanting to ask you something...</p>
+                <h1>Will you go out with me?</h1>
+                <p>There's something I've been meaning to ask you.</p>
                 <NoButton><YesButton onClick={celebrate} /></NoButton>
               </>
             )}
           </motion.section>
         </AnimatePresence>
       </main>
-      <footer>made with love &amp; a little bit of code ୨୧</footer>
+      <footer>made with a little code</footer>
     </MotionConfig>
   );
 }
