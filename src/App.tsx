@@ -40,15 +40,15 @@ export default function App() {
             {yes ? <Celebration onReplay={() => setYes(false)} /> : opened ? (
               <>
                 <BowDecoration />
-                <h1>Will you go out with me?</h1>
-                <p>Couldn't quite get the words out in person, so I built this instead.</p>
+                <h1>May I court you?</h1>
+                <p>I couldn't say it out loud, so I wrote it down and built it a home.</p>
                 <NoButton><YesButton onClick={celebrate} /></NoButton>
               </>
             ) : (
               <>
-                <h1 className="intro-title">Hey, you.</h1>
-                <p className="intro-text">I've been working on something for you. Open it when you have a quiet minute.</p>
-                <button className="pill intro-open" onClick={() => setOpened(true)}>Open it</button>
+                <h1 className="intro-title">Hi. It's me.</h1>
+                <p className="intro-text">I've kept something to myself for a while now, and I finally put it all in one place — for you.</p>
+                <button className="pill intro-open" onClick={() => setOpened(true)}>Take a look</button>
               </>
             )}
           </motion.section>
