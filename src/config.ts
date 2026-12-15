@@ -1,10 +1,5 @@
-// Edit your confession here. Each item is one paragraph.
-export const confession = [
-  "I like you — have for a while now — and I'd rather tell you properly than keep hinting at it.",
-  "Courting you sounds old-fashioned, and I mean it that way: your day, your favorite coffee, Sunday mornings.",
-  "Everything I know about love so far, I'd like to learn with you.",
-];
-export const closing = "Whenever you're ready, I'll be here.";
+// Edit your confession here.
+export const phrase = "You just made my whole year. ♡";
 // Ideas shown after the letter — first date options, in your words.
 export const ideas = [
   { title: 'Coffee, first', text: 'Your usual order, your favorite table, no rush.' },
