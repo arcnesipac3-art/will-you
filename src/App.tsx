@@ -9,6 +9,7 @@ import YesButton from './components/YesButton';
 
 export default function App() {
   const [yes, setYes] = useState(false);
+  const [opened, setOpened] = useState(false);
   const [sound, setSound] = useState(true);
   const audio = useRef<AudioContext | null>(null);
   const celebrate = () => {
@@ -35,13 +36,19 @@ export default function App() {
       </button>
       <main>
         <AnimatePresence mode="wait">
-          <motion.section key={String(yes)} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.5 }}>
-            {yes ? <Celebration onReplay={() => setYes(false)} /> : (
+          <motion.section key={yes ? 'yes' : opened ? 'ask' : 'intro'} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.5 }}>
+            {yes ? <Celebration onReplay={() => setYes(false)} /> : opened ? (
               <>
                 <BowDecoration />
                 <h1>Will you go out with me?</h1>
                 <p>There's something I've been meaning to ask you.</p>
                 <NoButton><YesButton onClick={celebrate} /></NoButton>
+              </>
+            ) : (
+              <>
+                <h1 className="intro-title">Hey, you.</h1>
+                <p className="intro-text">I made something small for you. It only takes a minute.</p>
+                <button className="pill intro-open" onClick={() => setOpened(true)}>Open it</button>
               </>
             )}
           </motion.section>

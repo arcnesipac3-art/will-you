@@ -28,3 +28,6 @@ footer { text-align:center; font-size:.85rem; position:relative; }
 .confetti span { position:absolute; left:50%; top:50%; }
 @keyframes float { 50% { transform:translateY(-22px) rotate(12deg); opacity:.75; } }
 @media (prefers-reduced-motion:reduce) { .floaters svg { animation:none; } }
+.intro-title { margin-top:2rem; }
+.intro-text { margin-top:1rem; font-size:1.05rem; }
+.intro-open { margin-top:2.5rem; min-height:52px; padding:0 2.5rem; font-size:1.05rem; background:#FFF9F5; border:2px solid #EFA3BA; }
