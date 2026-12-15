@@ -41,7 +41,6 @@ export default function App() {
               <>
                 <BowDecoration />
                 <h1>May I court you?</h1>
-                <p>I couldn't say it out loud, so I wrote it down and built it a home.</p>
                 <NoButton><YesButton onClick={celebrate} /></NoButton>
               </>
             ) : (
