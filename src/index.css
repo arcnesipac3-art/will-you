@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@layer base {
+  body { background:#FFF0F4; color:#754B5B; font-family:Nunito,system-ui,sans-serif; overflow-x:hidden; }
+  #root { min-height:100svh; display:flex; flex-direction:column; padding:1rem; }
+  h1 { font:600 clamp(2.4rem,8vw,4rem)/1.1 "Cormorant Garamond",Georgia,serif; text-wrap:balance; }
+  button { cursor:pointer; }
+  :focus-visible { outline:3px solid #754B5B; outline-offset:3px; }
+}
+main { flex:1; display:grid; grid-template-columns:minmax(0,1fr); place-items:center; position:relative; }
+main section { width:100%; max-width:34rem; text-align:center; }
+footer { text-align:center; font-size:.85rem; position:relative; }
+.bow { width:clamp(110px,30vw,160px); margin:0 auto .5rem; }
+.bubble-slot { height:64px; display:flex; align-items:center; justify-content:center; }
+.bubble { position:relative; background:#FFF9F5; border:2px solid #EFA3BA; border-radius:999px; padding:.4rem 1.1rem; font-weight:700; }
+.bubble::after { content:""; position:absolute; left:50%; bottom:-7px; width:10px; height:10px; background:#FFF9F5; border:solid #EFA3BA; border-width:0 2px 2px 0; transform:translateX(-50%) rotate(45deg); }
+.arena { position:relative; width:100%; touch-action:manipulation; }
+.pill { display:inline-flex; align-items:center; justify-content:center; gap:.4rem; border-radius:999px; font-weight:700; }
+.yes { position:absolute; top:8px; left:calc(50% - 90px); width:180px; height:60px; font-size:1.3rem; background:#EFA3BA; color:#4A2A37; border:2px solid #D87998; box-shadow:0 0 28px #EFA3BA99; }
+.no { background:#FFF9F5; border:2px dashed #D87998; }
+.arena .no { position:absolute; top:0; left:0; }
+.sound { position:absolute; top:1rem; right:1rem; z-index:2; width:44px; height:44px; display:grid; place-items:center; }
+.letter { background:#FFF9F5; border:2px solid #EFA3BA; outline:1px dashed #D87998; outline-offset:-10px; border-radius:28px; padding:2rem 1.5rem; }
+.letter p { margin-top:1rem; line-height:1.7; }
+.letter .pill { margin-top:1.5rem; min-height:48px; padding:0 1.5rem; }
+.floaters,.confetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
+.floaters svg { position:absolute; color:#EFA3BA; opacity:.45; animation:float 7s ease-in-out infinite; }
+.confetti { z-index:3; }
+.confetti span { position:absolute; left:50%; top:50%; }
+@keyframes float { 50% { transform:translateY(-22px) rotate(12deg); opacity:.75; } }
+@media (prefers-reduced-motion:reduce) { .floaters svg { animation:none; } }
