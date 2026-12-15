@@ -21,6 +21,7 @@ footer { text-align:center; font-size:.85rem; position:relative; }
 .sound { position:absolute; top:1rem; right:1rem; z-index:2; width:44px; height:44px; display:grid; place-items:center; }
 .letter { background:#FFF9F5; border:2px solid #EFA3BA; outline:1px dashed #D87998; outline-offset:-10px; border-radius:28px; padding:2rem 1.5rem; }
 .letter .pill { margin-top:1.5rem; min-height:48px; padding:0 1.5rem; }
+.flowers { width:clamp(130px,32vw,190px); margin:0 auto .75rem; display:block; }
 .floaters,.confetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
 .floaters svg { position:absolute; color:#EFA3BA; opacity:.45; animation:float 7s ease-in-out infinite; }
 .confetti { z-index:3; }
