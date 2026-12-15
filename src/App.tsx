@@ -41,13 +41,13 @@ export default function App() {
               <>
                 <BowDecoration />
                 <h1>Will you go out with me?</h1>
-                <p>There's something I've been meaning to ask you.</p>
+                <p>Couldn't quite get the words out in person, so I built this instead.</p>
                 <NoButton><YesButton onClick={celebrate} /></NoButton>
               </>
             ) : (
               <>
                 <h1 className="intro-title">Hey, you.</h1>
-                <p className="intro-text">I made something small for you. It only takes a minute.</p>
+                <p className="intro-text">I've been working on something for you. Open it when you have a quiet minute.</p>
                 <button className="pill intro-open" onClick={() => setOpened(true)}>Open it</button>
               </>
             )}

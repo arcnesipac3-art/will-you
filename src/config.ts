@@ -1,8 +1,8 @@
 // Edit your confession here. Each item is one paragraph.
 export const confession = [
-  "I like you. Been meaning to say it in person, but here we are.",
-  "You make ordinary days noticeably better, and I'd like to find out where this goes.",
-  "So, that's the whole website. The button below is the one that matters.",
+  "I like you. I've liked you for a while, and pretending otherwise stopped working.",
+  "You're the person I text first when something good happens, and I'd like to be more than that.",
+  "So that's the confession. Take your time with the button below.",
 ];
-export const closing = 'No pressure either way. ୨୧';
-export const teases = ['Wait.', 'Sure about that?', 'Try again.', 'Wrong button.', 'One more chance.', 'Still here.'];
+export const closing = "Whatever you answer, I'm glad you're in my life.";
+export const teases = ['Wait, really?', 'Are you sure though?', 'Think it over.', 'Not this one.', 'One more chance.', 'I get to ask twice, right?'];
